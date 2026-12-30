@@ -1,0 +1,4 @@
+sounddevice>=0.4.6
+pynput>=1.7.7
+pyperclip>=1.9.0
+pyinstaller>=6.10.0

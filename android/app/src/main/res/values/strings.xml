@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FlowPill</string>
+    <string name="accessibility_label">FlowPill Auto-Paste</string>
+    <string name="accessibility_desc">Inserts polished voice dictation directly into whichever text box you are focused on.</string>
+</resources>

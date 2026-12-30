@@ -1,0 +1,7 @@
+<resources>
+    <color name="pill_bg">#141418</color>
+    <color name="pill_listening">#EF4444</color>
+    <color name="pill_thinking">#F59E0B</color>
+    <color name="pill_done">#22C55E</color>
+    <color name="pill_accent">#3B82F6</color>
+</resources>
